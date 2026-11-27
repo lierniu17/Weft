@@ -12,6 +12,7 @@ storybook-static/
 .ruff_cache/
 .mypy_cache/
 .pytest_cache/
+.archify
 
 # e2e:bot run state and Playwright output
 tests/e2e/.state/
